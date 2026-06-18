@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDFBF7;
+  --color-beige: #F5F0E6;
+  --color-walnut: #4A3525;
+  --color-walnut-dark: #352519;
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-light: #2A2A2A;
+  --color-gold: #C5A880;
+  --color-gold-dark: #A88F65;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+  }
+}
+
+/* Custom Webkit Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A88F65;
+}
+
+/* Custom Utilities */
+.glass {
+  background: rgba(253, 251, 247, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 168, 128, 0.15);
+}
+
+.glass-dark {
+  background: rgba(26, 26, 26, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 168, 128, 0.1);
+}
+
+/* Custom Animations and Filters */
+.gold-glow {
+  box-shadow: 0 0 15px rgba(197, 168, 128, 0.3);
+}
+
+.gold-glow:hover {
+  box-shadow: 0 0 25px rgba(197, 168, 128, 0.6);
+}
+
+/* Smooth zoom transition */
+.zoom-image {
+  transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.zoom-image:hover {
+  transform: scale(1.05);
+}
+
+/* Scroll snap container for slider if needed */
+.snap-x-mandatory {
+  scroll-snap-type: x mandatory;
+}
+.snap-start {
+  scroll-snap-align: start;
+}
